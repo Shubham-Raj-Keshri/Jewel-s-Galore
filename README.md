@@ -1,31 +1,40 @@
-# Jewel-s-Galore
+# Jewel's Galore – Full Stack Jewellery Store Website
 
-A full-stack jewellery e-commerce project.
+A modern and responsive jewellery e-commerce website built with **React, Vite, Tailwind CSS**, and **React Router** on the frontend, with a Node.js/Express backend.
 
-## 🔗 Live Demo  
-[Visit Live Site](https://shubham-raj-keshri.github.io/Jewel-s-Galore/)
+---
 
-## 🛠 Tech Stack  
-**Frontend:** React.js, Vite, TailwindCSS, React Router  
-**Backend:** Node.js, Express.js, MongoDB (Mongoose)  
-**Deployment:** GitHub Pages (frontend), [mention backend host]
+## 🌐 Live Demo (Frontend)
+🔗 **https://shubham-raj-keshri.github.io/Jewel-s-Galore/**
 
-## 📁 Project Structure
-Frontend/ # React UI source
-Backend/ # Node/Express API source
-README.md # Project overview
+### 🎨 Frontend (React + Vite)
+- Modern and fully responsive UI
+- Category-wise jewellery display (Earrings, Rings, Bracelets, Pendants)
+- Image gallery with premium visuals
+- Smooth navigation using React Router
+- Tailwind CSS for fast UI development
 
-## ✅ Features  
-- Product listing, search & filter  
-- Product details page  
-- Cart functionality  
-- User authentication (if applicable)  
-- Admin dashboard (if applicable)  
-- Responsive design for mobile & desktop  
+### ⚙️ Backend (Node.js + Express)
+- REST APIs for products
+- Easy extension for checkout, auth, admin panel
+- Folder-based modular architecture
 
-## 🚀 How to Run Locally  
-### Frontend  
-```bash
-cd Frontend  
-npm install  
-npm run dev  
+---
+
+## 🔧 Technologies Used
+
+### Frontend:
+- React 19
+- Vite
+- Tailwind CSS
+- React Router DOM
+- React Icons
+- Lucide React Icons
+
+### Backend:
+- Node.js
+- Express.js
+
+---
+
+## 🚀 Running the Project Locally
